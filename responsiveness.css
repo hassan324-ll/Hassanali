@@ -1,0 +1,126 @@
+/* Responsive */
+@media (max-width: 900px) {
+  .main-container {
+    padding: 0 1rem;
+  }
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  .hero-image {
+    justify-content: center;
+  }
+
+  /* Show hamburger and hide menu on mobile */
+  .navbar-toggle {
+    display: flex;
+  }
+  .navbar-center {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    box-shadow: 0 4px 16px rgba(44, 62, 80, 0.08);
+    z-index: 100;
+    padding: 1rem 0;
+  }
+  .navbar-center.active {
+    display: flex;
+  }
+  .navbar {
+    position: relative;
+  }
+
+  /* car brands responsiveness */
+  .brands-row {
+    gap: 1rem;
+  }
+  .brand-box img {
+    max-width: 70px;
+  }
+  /* popular cars */
+  .popular-cars {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+  .popular-cars {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  #car-brands .main-container {
+    padding: 0 0.5rem;
+  }
+  .brands-row {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .brand-box {
+    flex: 1 1 33%;
+    padding: 0.7rem 0;
+  }
+  .brand-box img {
+    max-width: 60px;
+  }
+  /* car-types section */
+  .car-types-row {
+    gap: 1rem;
+  }
+  .car-types-box {
+    width: 45%;
+    margin-bottom: 1rem;
+  }
+  #car-types .main-container {
+    padding: 0 0.5rem;
+  }
+  .car-types-row {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .car-types-box {
+    width: 100%;
+  }
+  /* for form section */
+  #rental-form-section .main-container {
+    padding: 0 0.5rem;
+  }
+  .rental-form {
+    padding: 1.2rem 0.5rem;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  /* footer section */
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 0 1rem;
+  }
+  .footer-brand,
+  .footer-links,
+  .footer-contact {
+    align-items: flex-start;
+    width: 100%;
+  }
+  .site-footer {
+    padding: 2rem 0 0.7rem 0;
+    font-size: 0.97rem;
+  }
+  .footer-container {
+    padding: 0 0.5rem;
+    gap: 1.2rem;
+  }
+  .footer-logo {
+    width: 38px;
+    height: 38px;
+  }
+  .footer-title {
+    font-size: 1.1rem;
+  }
+}
